@@ -10,7 +10,7 @@ Input: `G × N` expression matrix (G genes × N cells)
 **Command to run model**
 
 ```bash
-python main.py --epochs 30 --batch_size 256 --net Non-Specific --num 1000 --data mHSC-GM
+python code/main.py --epochs 30 --batch_size 256 --net Non-Specific --num 1000 --data mHSC-GM
 ```
 
 ## Contact
