@@ -7,6 +7,10 @@ CUI-GRN requires single-cell RNA-seq expression data in the following format:
 
 Input: `G × N` expression matrix (G genes × N cells)
 
+**How to launch environment**
+With Python 3.9, install the dependencies from the repository root:
+python -m pip install -r requirements.txt --find-links https://download.pytorch.org/whl/torch_stable.html
+
 **Command to run model**
 
 ```bash
