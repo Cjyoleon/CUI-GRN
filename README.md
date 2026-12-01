@@ -1,18 +1,18 @@
 # CUI-GRN
 CUI-GRN is a computational framework for gene regulatory network inference from single-cell RNA sequencing data.
 
-## Usage
-
-CUI-GRN requires single-cell RNA-seq expression data in the following format:
-
-Input: `G × N` expression matrix (G genes × N cells)
-
-**How to launch environment**
+## How to launch environment
 
 With Python 3.9, install the dependencies from the repository root:
 ```bash
 python -m pip install -r requirements.txt --find-links https://download.pytorch.org/whl/torch_stable.html
 ```
+
+## Usage
+
+CUI-GRN requires single-cell RNA-seq expression data in the following format:
+
+Input: `G × N` expression matrix (G genes × N cells)
 
 **Command to run model**
 
