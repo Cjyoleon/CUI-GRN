@@ -1,9 +1,9 @@
 # CUI-GRN
 CUI-GRN is a computational framework for gene regulatory network inference from single-cell RNA sequencing data.
 
-## How to launch environment
+## Installation
 
-With Python 3.9, install the dependencies from the repository root:
+This project was tested on Linux with Python 3.9.23 and PyTorch 1.9.1 (CUDA 11.1), install the dependencies from the repository root:
 ```bash
 python -m pip install -r requirements.txt --find-links https://download.pytorch.org/whl/torch_stable.html
 ```
